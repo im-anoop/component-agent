@@ -1,12 +1,11 @@
 // Client-side component directive for Next.js
 "use client";
-
+import { getPage, initLivePreview } from "@/lib/contentstack";
 // Importing React hooks for state management and side effects
 import { useState, useEffect, useCallback } from "react";
 // Importing Contentstack Live Preview utilities for real-time content updates
 import ContentstackLivePreview from "@contentstack/live-preview-utils";
 // Importing functions to fetch page data and initialize live preview
-import { getPage, initLivePreview } from "@/lib/contentstack";
 // Importing Page type definition with alias to avoid naming conflicts
 import type { Page as PageProps } from "@/lib/types";
 // Importing the Page component to render the content
